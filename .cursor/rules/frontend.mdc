@@ -1,0 +1,7 @@
+# Frontend Rules
+
+- React functional componentを使用
+- hooksを利用
+- componentを肥大化させない
+- stateを最小限に
+- UIはシンプルに

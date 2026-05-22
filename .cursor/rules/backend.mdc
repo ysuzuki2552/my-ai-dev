@@ -1,0 +1,12 @@
+# Backend Rules
+
+- Java17を使用
+- Spring Boot 3系を使用
+- Controllerを薄く保つ
+- ビジネスロジックはServiceへ
+- RepositoryはDBアクセスのみ
+- nullを返さない
+- Optionalを適切に利用
+- RESTful APIを意識
+- DTOを利用
+- 例外処理は統一
